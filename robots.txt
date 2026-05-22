@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://henriqueejr.github.io/sitemap.xml
