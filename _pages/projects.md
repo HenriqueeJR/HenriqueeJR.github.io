@@ -5,7 +5,7 @@ permalink: /projects/
 description: A collection of robotics, embedded systems, and software engineering projects.
 nav: true
 nav_order: 2
-display_categories: [robotics, systems]
+display_categories: [robotics, control, systems]
 horizontal: false
 ---
 

@@ -1,10 +1,10 @@
 cv:
   name: Henrique Júnior
-  label: Robotics & Embedded Systems Engineer
+  label: Robotics & Control Systems Engineer
   email: henriquesilvacb@hotmail.com
   location: Brazil
   image: ""
-  summary: Software engineer specializing in robotics, UAV systems, and embedded software development. Experienced in real-time systems, concurrent programming, and industrial monitoring solutions.
+  summary: Robotics and control systems engineer specializing in UAV systems, optimal control, and embedded software. Experienced in MPC, H-infinity control, ROS2, real-time systems, and industrial monitoring.
 
   social_networks:
     - network: GitHub
@@ -17,20 +17,25 @@ cv:
         icon: fa-solid fa-code
         keywords: "C, C++, QML, Python, MATLAB, CMake"
 
-      - name: Frameworks & Libraries
+      - name: Control & Optimization
         level: Advanced
-        icon: fa-solid fa-layer-group
-        keywords: "Qt 5, Boost.Asio, MQTT, MAVLink"
+        icon: fa-solid fa-chart-line
+        keywords: "MPC, LQR, H-infinity, PANOC, CasADi, Multi-Objective Optimization, Trajectory Planning"
 
       - name: Robotics & UAV
         level: Advanced
         icon: fa-solid fa-robot
-        keywords: "Ground Control Stations, Telemetry, Mission Planning, Path Planning (A*, RRT*), Multi-Agent Systems"
+        keywords: "ROS2, Ground Control Stations, MAVLink, Telemetry, Path Planning (A*, RRT*), Multi-Agent Systems, Quadrotors, Tilt-Rotors"
+
+      - name: Frameworks & Libraries
+        level: Advanced
+        icon: fa-solid fa-layer-group
+        keywords: "Qt 5, Boost.Asio, ROS2, CasADi, MQTT, OPC DA"
 
       - name: Systems & Tools
         level: Advanced
         icon: fa-solid fa-gear
-        keywords: "Git, Docker, TCP/UDP Sockets, Concurrent Programming, Real-Time Systems, MQTT"
+        keywords: "Git, Docker, TCP/UDP Sockets, Concurrent Programming, Real-Time Systems, COM/DCOM"
 
     Projects:
       - name: ProVANT Ground Station
@@ -42,6 +47,47 @@ cv:
         start_date: 2021-01-01
         url: https://github.com/HenriqueeJR/GS_henrique
 
+      - name: Quadrotor Optimal Control
+        summary: MPC-based trajectory tracking for quadrotor UAVs using CasADi, with LQR baseline, zonotope planning, and hospital delivery scenarios.
+        highlights:
+          - Tracking MPC with CasADi
+          - Directional MPC variants
+          - Zonotope-based safe corridor computation
+        start_date: 2025-05-01
+        url: https://github.com/HenriqueeJR/TrabalhoControleOtimo
+
+      - name: Tilt-Rotor Nonlinear Control
+        summary: H-infinity nonlinear control for tilt-rotor UAVs with full dynamic modeling, regulation partitioning, and closed-loop simulation.
+        highlights:
+          - H-infinity robust control design
+          - Tilt-rotor dynamics with payload
+        start_date: 2025-11-01
+        url: https://github.com/HenriqueeJR/TrabalhoTCNL
+
+      - name: PANOC MPC Solver
+        summary: Proximal Averaged Newton-type optimal control solver for tracking MPC with obstacle avoidance, geofencing, and urban navigation.
+        highlights:
+          - Real-time trajectory optimization
+          - Multiple navigation scenarios
+        start_date: 2026-03-01
+        url: https://github.com/HenriqueeJR/Projeto_PANOC
+
+      - name: ROS2 Workspace
+        summary: ROS2 development workspace with C++/Python pub/sub nodes, custom packages, and TurtleSim integration.
+        highlights:
+          - Topic-based communication
+          - Multi-language node development
+        start_date: 2026-05-01
+        url: https://github.com/HenriqueeJR/ros2_basic_workspace
+
+      - name: Robotarium MATLAB Simulator
+        summary: MATLAB simulator for the Robotarium swarm robotics testbed, supporting barrier functions and multi-agent coordination.
+        highlights:
+          - Multi-agent robot simulation
+          - Directly deployable to physical Robotarium
+        start_date: 2026-03-01
+        url: https://github.com/HenriqueeJR/robotarium-matlab-simulator
+
       - name: Data Acquisition System
         summary: Asynchronous TCP server for industrial sensor data collection using Boost.Asio with concurrent file logging and query capabilities.
         highlights:
@@ -50,6 +96,14 @@ cv:
         start_date: 2023-10-01
         url: https://github.com/HenriqueeJR/data-aquisition-system
 
+      - name: OPC Industrial Data System
+        summary: OPC DA client/server for industrial process data exchange with TCP distribution and asynchronous callbacks.
+        highlights:
+          - OPC Data Access interface
+          - TCP socket data distribution
+        start_date: 2024-06-01
+        url: https://github.com/HenriqueeJR/TP-SDA
+
       - name: Machine Health Monitoring
         summary: MQTT-based monitoring system for industrial environments with anomaly detection, trend analysis, and automated alerting.
         highlights:
@@ -57,6 +111,14 @@ cv:
           - Anomaly detection and alerting
         start_date: 2023-11-01
         url: https://github.com/HenriqueeJR/machine-health-monitoring
+
+      - name: Multi-Objective Optimization
+        summary: Transportation logistics optimization using multi-objective methods for route planning, inventory management, and cost minimization.
+        highlights:
+          - Pareto-front analysis
+          - Real-world data processing
+        start_date: 2024-12-01
+        url: https://github.com/HenriqueeJR/Otimizacao-Multiobjetivo---TC
 
       - name: EcoSim
         summary: Dynamic ecosystem simulation with concurrent entity processing — plants, herbivores, and carnivores interact on a grid.
@@ -74,14 +136,6 @@ cv:
         start_date: 2023-08-01
         url: https://github.com/HenriqueeJR/maze_runner
 
-      - name: Robotarium MATLAB Simulator
-        summary: MATLAB simulator for the Robotarium swarm robotics testbed, supporting barrier functions and multi-agent coordination.
-        highlights:
-          - Multi-agent robot simulation
-          - Directly deployable to physical Robotarium
-        start_date: 2026-03-01
-        url: https://github.com/HenriqueeJR/robotarium-matlab-simulator
-
     Languages:
       - name: Portuguese
         summary: "Native speaker"
@@ -92,12 +146,16 @@ cv:
     Interests:
       - name: Robotics & UAV Systems
         icon: fa-solid fa-robot
-        keywords: "Ground Control Stations, Autonomous Navigation, Multi-Agent Systems, Swarm Robotics"
+        keywords: "Ground Control Stations, Autonomous Navigation, Multi-Agent Systems, Swarm Robotics, ROS2"
+
+      - name: Control Systems
+        icon: fa-solid fa-chart-line
+        keywords: "Model Predictive Control, H-infinity, LQR, Nonlinear Control, Optimal Control, PANOC"
 
       - name: Embedded & Real-Time Systems
         icon: fa-solid fa-microchip
-        keywords: "Real-Time Processing, Sensor Networks, Industrial Monitoring, IoT"
+        keywords: "Real-Time Processing, Sensor Networks, Industrial Monitoring, OPC, IoT"
 
-      - name: Concurrent Programming
+      - name: Optimization
         icon: fa-solid fa-diagram-project
-        keywords: "Multi-threading, Asynchronous I/O, Distributed Systems"
+        keywords: "CasADi, Multi-Objective Optimization, Trajectory Planning, Obstacle Avoidance"

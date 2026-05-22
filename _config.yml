@@ -9,11 +9,11 @@ last_name: Júnior
 contact_note: >
   Feel free to reach out via email or connect with me on GitHub.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Robotics & embedded systems engineer. Portfolio showcasing UAV ground stations, industrial monitoring, and concurrent simulations.
+  Robotics & control systems engineer. Portfolio showcasing UAV systems, MPC controllers, ROS2, industrial monitoring, and optimization.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: robotics, uav, ground-station, c++, embedded-systems, portfolio, henrique-junior
+keywords: robotics, uav, mpc, optimal-control, ros2, c++, matlab, casadi, embedded-systems, portfolio
 lang: en
 icon: 🤖 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
