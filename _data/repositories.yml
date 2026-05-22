@@ -1,14 +1,18 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - HenriqueeJR
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - HenriqueeJR/GS_henrique
+  - HenriqueeJR/TrabalhoControleOtimo
+  - HenriqueeJR/Projeto_PANOC
+  - HenriqueeJR/TrabalhoTCNL
+  - HenriqueeJR/ros2_basic_workspace
+  - HenriqueeJR/robotarium-matlab-simulator
+  - HenriqueeJR/data-aquisition-system
+  - HenriqueeJR/Otimizacao-Multiobjetivo---TC
+  - HenriqueeJR/TP-SDA
+  - HenriqueeJR/machine-health-monitoring
+  - HenriqueeJR/ecosim
+  - HenriqueeJR/maze_runner
